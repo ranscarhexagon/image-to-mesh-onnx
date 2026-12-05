@@ -1,0 +1,29 @@
+# Models and data: downloaded or made by the scripts, never committed
+/models/
+/out/
+/release/
+*.onnx
+*.onnx.data
+*.ckpt
+*.safetensors
+*.bin
+*.npy
+*.npz
+*.part
+
+# Build (*.obj is also the mesh format)
+/cpp/build/
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors
+.vscode/

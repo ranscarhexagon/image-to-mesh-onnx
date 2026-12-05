@@ -1,0 +1,15 @@
+# For export_onnx.py and check.py. PyTorch with CUDA comes from PyTorch's own index:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+#   pip install -r requirements.txt
+transformers==4.57.6        # 5.x renamed ViT's layers: TripoSR's checkpoint no longer loads
+omegaconf==2.4.0
+einops==0.8.2
+huggingface_hub==0.36.2
+numpy
+pillow
+onnx==1.23.2
+onnxscript==0.7.2
+
+# prepare_image.py (U²-Net) and mesh.py
+onnxruntime-gpu[cuda,cudnn]==1.32.0   # with the CUDA 13 and cuDNN 9 DLLs the C++ program needs
+scikit-image
